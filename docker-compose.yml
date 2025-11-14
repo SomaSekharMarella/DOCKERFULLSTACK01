@@ -13,7 +13,7 @@ services:
       - springboot-mysql-net
 
   backend:
-    image: somasekharmarella/docker-1frontend:latest
+    image: somasekharmarella/docker-1backend:latest
     container_name: springboot
     ports:
       - "2025:2003"
@@ -24,7 +24,7 @@ services:
       - springboot-mysql-net
 
   frontend:
-    image: somasekharmarella/docker-1backend:latest
+    image: somasekharmarella/docker-1frontend:latest
     container_name: react
     ports:
       - "2001:80"
